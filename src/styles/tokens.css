@@ -1,0 +1,68 @@
+@font-face {
+  font-family: 'Geist Sans';
+  src: url('../../node_modules/geist/dist/fonts/geist-sans/Geist-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Sans';
+  src: url('../../node_modules/geist/dist/fonts/geist-sans/Geist-Italic[wght].woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Geist Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, SFMono-Regular, monospace;
+
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-tactile: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --bg-canvas: #F4F1EA;
+  --bg-surface: #EAE5DA;
+  --bg-surface-2: #FBF9F4;
+  --bg-elevated: rgba(251, 249, 244, 0.82);
+
+  --text-primary: #0B0B0C;
+  --text-secondary: #43403A;
+  --text-muted: #5F5B53;
+
+  --border-hairline: rgba(11, 11, 12, 0.12);
+  --border-strong: rgba(11, 11, 12, 0.24);
+  --inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.75);
+  --shadow-ambient: 0 22px 48px -20px rgba(11, 11, 12, 0.12);
+
+  --accent: #C93E0A;
+  --accent-fill: #FF5A1F;
+  --accent-ink: #0B0B0C;
+  --accent-soft: rgba(255, 90, 31, 0.12);
+
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --bg-canvas: #0B0B0C;
+  --bg-surface: #131316;
+  --bg-surface-2: #1A1A1E;
+  --bg-elevated: rgba(19, 19, 22, 0.80);
+
+  --text-primary: #F4F1EA;
+  --text-secondary: #BAB5AC;
+  --text-muted: #8E8980;
+
+  --border-hairline: rgba(244, 241, 234, 0.11);
+  --border-strong: rgba(244, 241, 234, 0.24);
+  --inner-highlight: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-ambient: 0 24px 60px -22px rgba(0, 0, 0, 0.75);
+
+  --accent: #FF5A1F;
+  --accent-fill: #FF5A1F;
+  --accent-ink: #0B0B0C;
+  --accent-soft: rgba(255, 90, 31, 0.14);
+
+  color-scheme: dark;
+}
